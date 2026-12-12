@@ -1,6 +1,6 @@
 import { test, expect, Page } from '@playwright/test';
 
-test.describe('Swag Labs', () => {
+test.describe('07-12 Swag Labs', () => {
   test('Level 1: 1.4 & 1.5 - Error message when username is empty and close button', async ({ page }) => {
     await page.goto('https://www.saucedemo.com');
 
